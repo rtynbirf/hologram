@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/hologram"><img src="banner.png" width="100%" alt="hologram — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/hologram@main/repo-muse.svg" width="100%" alt="Муза hologram: мастерская МЕРКЛ · ОСКОЛКИ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -14,13 +8,25 @@
 
 <!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
 <div align="center">
-  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы hologram в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы hologram №66 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
 </div>
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 61 | 9 | 225 | 2026-11-30 | 3 |
+| 61 | 9 | 226 | 2026-11-30 | 3 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# hologram
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/hologram"><img src="banner.png" width="100%" alt="hologram — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # hologram
 
