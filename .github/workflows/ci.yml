@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "23 5 * * *"   # ежедневно: вселенная обязана собираться из живых репо
+    - cron: "20 6 * * *"   # ежедневно: вселенная обязана собираться из живых репо
   workflow_dispatch: {}
 concurrency:
   group: hologram-ci
