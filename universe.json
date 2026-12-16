@@ -1,14 +1,14 @@
 [
  {
   "name": ".github",
-  "desc": ".github — дефолтные community health files",
+  "desc": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды",
   "lang": "Python",
   "cluster": ""
  },
  {
   "name": "H-PE11-PHOENIX",
   "desc": "PHOENIX-11: ворклог операций TH-* (журнал неповторимых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine.",
-  "lang": "PowerShell",
+  "lang": "Python",
   "cluster": "OS"
  },
  {
@@ -22,6 +22,12 @@
   "desc": "agryp — неспящий супервизор агентов уровня PID 1",
   "lang": "Python",
   "cluster": "AGENTS"
+ },
+ {
+  "name": "assembly-protocol",
+  "desc": "Верификация через исполнение: протокол сборки v7. Двое независимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно.",
+  "lang": "Python",
+  "cluster": ""
  },
  {
   "name": "cell-rs",
@@ -44,7 +50,7 @@
  {
   "name": "code",
   "desc": "Код дома: скрипты и снипеты — место по канону §4",
-  "lang": "Shell",
+  "lang": "Python",
   "cluster": ""
  },
  {
@@ -58,6 +64,18 @@
   "desc": "COMMONS — один организм из лучших открытых проектов: геном-спеки, синапсы MCP, кровь событий, иммунитет-лицензии. Органы остаются на upstream — единым становится обмен. ЦЕЛОЕ = ЧЕЛОВЕК > суммы частей.",
   "lang": "Python",
   "cluster": "SWARM"
+ },
+ {
+  "name": "disciplina-myshleniya",
+  "desc": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именованных запретов, дыр 0). Голова=свёртка SHA-256 журнала. Реес",
+  "lang": "HTML",
+  "cluster": ""
+ },
+ {
+  "name": "dogovor",
+  "desc": "Договор агента: правила, которыми роя связывает себя сам. Правило = карточка 6 строк + автомат. Страж на каждый пуш.",
+  "lang": "Python",
+  "cluster": ""
  },
  {
   "name": "domovenok",
@@ -108,6 +126,12 @@
   "cluster": ""
  },
  {
+  "name": "factum",
+  "desc": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "fond-host",
   "desc": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров",
   "lang": "Python",
@@ -116,6 +140,12 @@
  {
   "name": "free-man",
   "desc": "FREE MAN 0.2.2 — browser autonomy for Chrome MV3. 108 tracker/ads/CNAME domains blocked 100% on-device. No account, no cloud, no telemetry.",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "genesis-v05",
+  "desc": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно",
   "lang": "Python",
   "cluster": ""
  },
@@ -132,6 +162,12 @@
   "cluster": ""
  },
  {
+  "name": "global-practice-atlas",
+  "desc": "Глобальный атлас практик 2026 (v1.6): 1145 живых позиций из 1154 строк, 9 поглощений с сохранением строк; РЕЛОМАТ 43/43 · 11/11; сверка полным текстом PDF; open_fields=0",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "global-video-platforms-registry",
   "desc": "Верифицированный реестр 1071 видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence",
   "lang": "Python",
@@ -139,13 +175,19 @@
  },
  {
   "name": "hologram",
-  "desc": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 64 репо вселенной, стратегия слоёв",
+  "desc": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 90 репо вселенной (сверка 09.12, было 87 — факт census 2026-12-09: 91 публичных, 1 fork) — РАССИНХРОН-2 закрыт журналом lex-d",
   "lang": "Python",
   "cluster": ""
  },
  {
   "name": "index",
   "desc": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "inv-automat",
+  "desc": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор",
   "lang": "Python",
   "cluster": ""
  },
@@ -158,7 +200,7 @@
  {
   "name": "karaoke-dream",
   "desc": "Браузерное караоке мечты: неон, гид-вокал, оценка голоса в реальном времени и Зелёный коридор — тональность подстраивается под певца. Vanilla JS + WebAudio, zero-dependency.",
-  "lang": "JavaScript",
+  "lang": "Python",
   "cluster": "SINGULAR"
  },
  {
@@ -170,7 +212,7 @@
  {
   "name": "kb",
   "desc": "Знания дома: канон-тексты, гайды, досье — место по канону §4",
-  "lang": "",
+  "lang": "Python",
   "cluster": ""
  },
  {
@@ -192,8 +234,20 @@
   "cluster": ""
  },
  {
+  "name": "lex-domus",
+  "desc": "ЖУРНАЛ ДОМА: claim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "lex-naturae",
   "desc": "Lex Naturae — claim/evidence ledger. Separates observations from hypotheses, philosophical principles and institutional rules. Machine-verifiable: CSV cell extraction, excerpt verification, SHA-256 ar",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "lfs-core",
+  "desc": "Испытательный стенд автономного агента: цель/обязательство/пересмотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги).",
   "lang": "Python",
   "cluster": ""
  },
@@ -205,15 +259,45 @@
  },
  {
   "name": "markitdown",
-  "desc": "MarkItDown",
+  "desc": "MarkItDown · форк microsoft/markitdown в составе флота: витрина upstream-интеграции; Actions включены (allowed: all)",
   "lang": "Python",
   "cluster": "VAULT"
+ },
+ {
+  "name": "meta",
+  "desc": "МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI.",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "meta-layer-kit",
+  "desc": "meta-layer-kit: единый ZIP набора мета-управления",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "mirror-vault",
+  "desc": "Зеркало-хранилище аккаунта rtynbirf: release-активы = части полного зеркала. Сборка: скачать все активы release mirror-2026-12-01 в одну папку, bash СОБРАТЬ-ЗЕРКАЛО.sh",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "nemoy-svidetel",
+  "desc": "НЕМОЙ СВИДЕТЕЛЬ · Genesis Engine — свидетель = сведёт. Branch Reconciliation Engine v0.8.3: неразрушающее сведение ветвей становления. H_до ⊆ H_после.",
+  "lang": "Python",
+  "cluster": ""
  },
  {
   "name": "neutral-browser",
   "desc": "Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПОЛЬЗОВАТЕЛЯ",
   "lang": "Rust",
   "cluster": "OS"
+ },
+ {
+  "name": "noosetka",
+  "desc": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render",
+  "lang": "Python",
+  "cluster": ""
  },
  {
   "name": "nous",
@@ -226,6 +310,12 @@
   "desc": "OS-FORGE v0.1.1 — самодостаточный автономный батник: карта среды (железо+ОС по фактам) → решение → сеть (репозиторий пунктов) → сборка актуальной ОС → готовый ISO с манифестом. Windows (cmd+PowerShell",
   "lang": "Python",
   "cluster": "OS"
+ },
+ {
+  "name": "phoenix-engine",
+  "desc": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО",
+  "lang": "HTML",
+  "cluster": ""
  },
  {
   "name": "polimat-hub",
@@ -254,7 +344,7 @@
  {
   "name": "polymath-atlas-v107",
   "desc": "POLYMATH-ATLAS v107.1-FINAL — honest evidence-audit framework in Lean 4. VERIFIED ENGINEERING FRAMEWORK (prototype), not a theorem prover. Open verification protocol in README.",
-  "lang": "Lean",
+  "lang": "Python",
   "cluster": "ATLASES"
  },
  {
@@ -306,6 +396,12 @@
   "cluster": "VAULT"
  },
  {
+  "name": "relomat",
+  "desc": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMENTARY, MEMBER-OF, INSTANCE, FRAMEWORK · stdlib · unittest 11/",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "rent-mechanism-q43",
   "desc": "Рентный механизм: ядро Q43 v2, шесть законов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч).",
   "lang": "Python",
@@ -314,6 +410,12 @@
  {
   "name": "repo-doctrine",
   "desc": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта.",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "repo-seed",
+  "desc": "Зерно дома: шаблон новорождённого — мембрана+CI+закон рождения (принцип №7 канона 27). Use this template → оснащённый орган.",
   "lang": "Python",
   "cluster": ""
  },
@@ -331,7 +433,7 @@
  },
  {
   "name": "rtynbirf.github.io",
-  "desc": "ЛАКОРНИЯ · MEGA-PLAYER SINGULYAR",
+  "desc": "RTYNBIRF LΛBS — 91 Worlds. One Organism. · фасад вселенной rtynbirf · LACORNIA player (быв. ЛАКОРНИЯ · MEGA-PLAYER SINGULYAR)",
   "lang": "HTML",
   "cluster": "HUB"
  },
@@ -355,7 +457,7 @@
  },
  {
   "name": "ruvson-lyrics",
-  "desc": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP",
+  "desc": "RUVSON — фонд 71: 68 чистовиков + 3 ASR-транскрипции (честно); ФОНД-АВТОМАТ 71x6 в CI; корпус+пломбы sha256; экспозиция 71 страница; звук-сверка 1/71",
   "lang": "JavaScript",
   "cluster": ""
  },
@@ -367,7 +469,7 @@
  },
  {
   "name": "singulyar",
-  "desc": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 64 песни · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)",
+  "desc": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · ",
   "lang": "HTML",
   "cluster": "SINGULAR"
  },
@@ -382,6 +484,12 @@
   "desc": "Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B-Instruct GGUF частями + инструкционный слой (ОБУЧЕНИЕ). Веса Apache-2.0, генерация — в браузере человека.",
   "lang": "Python",
   "cluster": "SINGULAR"
+ },
+ {
+  "name": "svobodny-dom",
+  "desc": "СВОБОДНЫЙ ДОМ — Автономия Браузера 1.0.1: щит 108 доменов (CNAME-клоакинг) + интегратор авто-списков на автомате + паузы/ПКМ + многоликость вкладок + GPC + стирание + экспорты. MV3, Chrome 121+, local",
+  "lang": "JavaScript",
+  "cluster": ""
  },
  {
   "name": "task-graph-propagator",
@@ -409,7 +517,7 @@
  },
  {
   "name": "universal-agent",
-  "desc": "UniversalAgent (TsUA) - single-brain holistic agent: one LLM core, closed perception-action loop, four-layer memory, sandboxed tools. Pure stdlib.",
+  "desc": "Универсальный Целостный Агент (ЦУА) v0.x — историческое тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения.",
   "lang": "Python",
   "cluster": "AGENTS"
  },
