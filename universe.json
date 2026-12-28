@@ -552,6 +552,12 @@
   "cluster": ""
  },
  {
+  "name": "witness-protocol",
+  "desc": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: claim → evidence {run_id, sha, http, sha256, такт} — открытый стандарт машинной приёмки роя. Спека v0.1 (witness/1) + JSON Schema + stdlib-верификатор. Честный красный лучше зе",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "yazyk-skvoz-epohi",
   "desc": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite autom",
   "lang": "HTML",
