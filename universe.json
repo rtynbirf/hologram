@@ -222,6 +222,12 @@
   "cluster": ""
  },
  {
+  "name": "khozyain-mirror",
+  "desc": "Зеркало khozyain (SSOT свидетеля роя) — снятие A-001: Dead Vendor Test. Процедура переперенаправления — в sync/RE_POINT_PROCEDURE.md.",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "language-through-the-ages",
   "desc": "Язык сквозь эпохи — автономная HTML-экспозиция: семь способов мыслить язык (7 эпох × 7 гарнитур, эпистемические комментарии)",
   "lang": "HTML",
