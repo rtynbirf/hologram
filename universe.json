@@ -222,6 +222,12 @@
   "cluster": ""
  },
  {
+  "name": "khozyain-mirror",
+  "desc": "Зеркало khozyain (SSOT свидетеля роя) — снятие A-001: Dead Vendor Test. Процедура переперенаправления — в sync/RE_POINT_PROCEDURE.md.",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "language-through-the-ages",
   "desc": "Язык сквозь эпохи — автономная HTML-экспозиция: семь способов мыслить язык (7 эпох × 7 гарнитур, эпистемические комментарии)",
   "lang": "HTML",
@@ -318,6 +324,12 @@
   "cluster": ""
  },
  {
+  "name": "pid-integrity",
+  "desc": "Закон Сохранения Целостности (PID — Process-Invariant Dynamics): канон ЗСЦ дословно + исполнимая верификация (Нётер flat/U(1) = ДЕРЖИТСЯ, Маделунг 4/4, CBF-демо) + ревизия второго исполнителя · тело д",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
   "name": "polimat-hub",
   "desc": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты.",
   "lang": "Python",
@@ -382,6 +394,12 @@
   "desc": "ПОЛИМАТ · TOOLS-ATLAS — каталог 665 AI-инструментов по контракту ГОЛОГРАММА v1 (6 слоёв, 3 статуса, закон цепочек). 147 local vs 151 cloud. 3 конфигурации железа. 12 софт-компонентов. Пломбы SHA256. П",
   "lang": "HTML",
   "cluster": "ATLASES"
+ },
+ {
+  "name": "protochelovek",
+  "desc": "Проточеловек — корпус, синтез, аудит",
+  "lang": "Python",
+  "cluster": ""
  },
  {
   "name": "red-thread-debt-audit",
@@ -536,6 +554,12 @@
  {
   "name": "windows-chronicle",
   "desc": "Полная хроника Microsoft Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов",
+  "lang": "Python",
+  "cluster": ""
+ },
+ {
+  "name": "witness-protocol",
+  "desc": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: claim → evidence {run_id, sha, http, sha256, такт} — открытый стандарт машинной приёмки роя. Спека v0.1 (witness/1) + JSON Schema + stdlib-верификатор. Честный красный лучше зе",
   "lang": "Python",
   "cluster": ""
  },
