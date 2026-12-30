@@ -16,7 +16,10 @@ API = "https://api.github.com"
 # Репо, исключённые из раздачи осколков (слой 1.2) — замороженные по построению:
 # door-zero заморожена по построению (TZ-DOOR-ZERO-001): пустота не наполняется.
 # Её запись живёт в индексе каждого осколка и в blob (Release) — целое не страдает.
-FROZEN = {"door-zero", "karta", "fond-host", "lex-naturae", "singulyar-a0-audit"}
+FROZEN = {"door-zero", "karta", "fond-host", "lex-naturae", "singulyar-a0-audit",
+           "genesis-v05"}  # main под ruleset main-protection (PR+4 чека) — прямая
+                            # раздача осколков невозможна; заморозка по образцу TZ:
+                            # запись живёт в индексе соседей, целое не страдает (r=3)
 
 def archived_names():
     """Замороженные-архив репо (GitHub archived: read-only по построению).
